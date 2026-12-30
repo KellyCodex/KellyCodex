@@ -6,8 +6,6 @@ Former incident responder with a background in health tech. Now I build security
 
 They do the tedious work, keep the evidence, and don't make a risky move without a human pulling the string.
 
-<p align="center"><img src="https://user-images.githubusercontent.com/103770244/166743555-ea946023-f0a8-47de-8999-a62f5004c18f.gif" alt="" width="600"></p>
-
 ## The bots
 
 | | What it does | Known for |
@@ -41,12 +39,18 @@ These are working prototypes, built in the open. Each security bot's README says
 
 ## Contact
 
-<img src="https://user-images.githubusercontent.com/103770244/166720458-ebe54efe-afee-44d3-be8c-f4053b6bc8dc.gif" alt="" width="320" align="right">
-
-Automation, SecOps, or a process that's slowly killing your team: [k3llycodex@gmail.com](mailto:k3llycodex@gmail.com) or [LinkedIn](https://www.linkedin.com/in/kellyheger/)
-
-<br clear="right">
-
-<p align="center"><img src="https://user-images.githubusercontent.com/103770244/166744549-fdec55ef-f30a-44d2-86f3-38796329ad24.gif" alt="" width="600"></p>
+<table>
+<tr>
+<td width="280"><img src="https://user-images.githubusercontent.com/103770244/166720458-ebe54efe-afee-44d3-be8c-f4053b6bc8dc.gif" alt="Dr. Stone GIF" width="260"></td>
+<td>
+<b>Me, when the logs finally make sense.</b>
+<br><br>
+Got a process that's slowly killing your team? Let's fix it with science.
+<br><br>
+<a href="mailto:k3llycodex@gmail.com">k3llycodex@gmail.com</a><br>
+<a href="https://www.linkedin.com/in/kellyheger/">LinkedIn</a>
+</td>
+</tr>
+</table>
 
 <sub>No responders were harmed in the making of these bots. Several were allowed to sleep.</sub>
