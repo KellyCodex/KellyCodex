@@ -1,29 +1,29 @@
-<img src="banner.svg" alt="KellyCodex: security bots that do the boring part" width="100%">
+<img src="banner.svg" alt="KellyCodex: five robot marionettes on strings. Security bots on a short leash." width="100%">
 
-# Hi, I'm Kelly 💅
+# Kelly
 
-I'm a former incident responder with a background in health tech. Now I build security bots for the parts of the job that make people want to lie down on the floor.
+Former incident responder with a background in health tech. Now I build security bots for the parts of the job that break people.
 
-They do the tedious work, keep receipts, and ask a human before anything risky.
+They do the tedious work, keep the evidence, and don't make a risky move without a human pulling the string.
 
-## Meet the bots
+## The bots
 
-| | What she does | Known for |
+| | What it does | Known for |
 |---|---|---|
-| 🔴 **[Threat Bot](https://github.com/KellyCodex/threat-intel-bot)** | Matches your tech stack to new vulnerabilities and posts what to fix first in Slack | Reading every CVE so you don't have to |
-| 🔎 **[Evidence Bot](https://github.com/KellyCodex/evidence-bot)** | Turns Okta and AWS logs into one timeline and a one-page finding | Knowing exactly where you were at 2:13 AM |
-| 📋 **[IR Paperwork Bot](https://github.com/KellyCodex/ir-paperwork-bot)** | Runs the incident channel, updates Jira and drafts the post-mortem | Doing the group project alone, happily |
-| 📅 **[Mom Ops Bot](https://github.com/KellyCodex/mom-ops-bot)** | Turns school and family email into calendar events and reminders | Never forgetting picture day |
-| 🎸 **[Master of Puppets](https://github.com/KellyCodex/master-of-puppets)** | Watches the other four for stolen keys, changed code and bad behavior | Trust issues, professionally |
+| **[Threat Bot](https://github.com/KellyCodex/threat-intel-bot)** | Matches your tech stack to new vulnerabilities and posts what to fix first in Slack | Bad news, every weekday, 7:30 AM |
+| **[Evidence Bot](https://github.com/KellyCodex/evidence-bot)** | Turns Okta and AWS logs into one timeline and a one-page finding | Knowing exactly where you were at 2:13 AM |
+| **[IR Paperwork Bot](https://github.com/KellyCodex/ir-paperwork-bot)** | Runs the incident channel, updates Jira and drafts the post-mortem | Suffering so you don't have to |
+| **[Mom Ops Bot](https://github.com/KellyCodex/mom-ops-bot)** | Turns school and family email into calendar events and reminders | Never being ambushed by picture day |
+| 🎸 **[Master of Puppets](https://github.com/KellyCodex/master-of-puppets)** | Watches the other four for stolen keys, changed code and bad behavior | Trusting no one, including itself |
 
-**How they work together:** Threat Bot says what to patch. Evidence Bot checks whether anyone got in. IR Paperwork Bot writes it all down. Master of Puppets makes sure nobody's acting up.
+**How they work together:** Threat Bot says what to patch. Evidence Bot checks whether anyone got in. IR Paperwork Bot writes it all down. Master of Puppets holds the strings.
 
 ## House rules
 
 1. **A human makes the big calls.** Bots recommend. People decide.
 2. **"I don't know" is a complete sentence.** If a check didn't run, the report says so. Nobody gets a fake all-clear.
-3. **Receipts, always.** Evidence is fingerprinted, approvals have names on them, and logs get checked for edits.
-4. **AI doesn't get the car keys.** It can write a draft or pull out a date. It can't click, send or spend.
+3. **Everything leaves a trail.** Evidence is fingerprinted, approvals have names on them, and logs get checked for edits.
+4. **The AI stays in its cage.** It can write a draft or pull out a date. It can't click, send or spend.
 5. **Talk like a person.** If an executive needs a glossary, I'm not done writing.
 
 ## What I work with
@@ -34,10 +34,8 @@ They do the tedious work, keep receipts, and ask a human before anything risky.
 
 These are working prototypes, built in the open. Each security bot's README says what it can't do, because that's the part you actually need to know.
 
-## Say hi
+## Contact
 
-Want to talk about automation, SecOps or a process that's quietly ruining your week?
+Automation, SecOps, or a process that's slowly killing your team: [k3llycodex@gmail.com](mailto:k3llycodex@gmail.com) or [LinkedIn](https://www.linkedin.com/in/kellyheger/)
 
-💌 [k3llycodex@gmail.com](mailto:k3llycodex@gmail.com) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/kellyheger/)
-
-<sub>No responders were harmed in the making of these bots. Several were allowed to go to bed.</sub>
+<sub>No responders were harmed in the making of these bots. Several were allowed to sleep.</sub>
