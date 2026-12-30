@@ -1,8 +1,6 @@
-<img src="banner.svg" alt="KellyCodex: five robot marionettes on strings. Security bots on a short leash." width="100%">
+<img src="banner.svg" alt="Security bots on a short leash. One large robot holds the strings of four smaller ones." width="100%">
 
-# Kelly
-
-Former incident responder with a background in health tech. Now I build security bots for the parts of the job that break people.
+I'm a former incident responder with a background in health tech. Now I build security bots for the parts of the job that break people.
 
 They do the tedious work, keep the evidence, and don't make a risky move without a human pulling the string.
 
@@ -47,7 +45,7 @@ These are working prototypes, built in the open. Each security bot's README says
 <br><br>
 Got a process that's slowly killing your team? Tell me everything.
 <br><br>
-<a href="mailto:k3llycodex@gmail.com">k3llycodex@gmail.com</a><br>
+<a href="mailto:k3llycodex@gmail.com">Email me</a><br>
 <a href="https://www.linkedin.com/in/kellyheger/">LinkedIn</a>
 </td>
 </tr>
