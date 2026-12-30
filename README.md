@@ -6,6 +6,8 @@ Former incident responder with a background in health tech. Now I build security
 
 They do the tedious work, keep the evidence, and don't make a risky move without a human pulling the string.
 
+<p align="center"><img src="https://user-images.githubusercontent.com/103770244/166743555-ea946023-f0a8-47de-8999-a62f5004c18f.gif" alt="" width="600"></p>
+
 ## The bots
 
 | | What it does | Known for |
@@ -28,14 +30,23 @@ They do the tedious work, keep the evidence, and don't make a risky move without
 
 ## What I work with
 
-**Security:** incident response, DFIR, SIEM, threat intel, detection and alerting
-
-**Tools:** Python, Bash, C#, PHP, Google Apps Script, Slack, Jira, Datadog, Okta, AWS CloudTrail
+| | |
+|---|---|
+| **Security** | Incident response, DFIR, SIEM, threat intel, detection and alerting |
+| **Languages** | Python, Bash, C#, PHP, Google Apps Script |
+| **Platforms** | Slack, Jira, Confluence, Datadog, Okta, AWS CloudTrail, GitHub Actions |
+| **Frameworks** | MITRE ATT&CK, CISA KEV, OWASP Top 10 for Agentic Applications |
 
 These are working prototypes, built in the open. Each security bot's README says what it can't do, because that's the part you actually need to know.
 
 ## Contact
 
+<img src="https://user-images.githubusercontent.com/103770244/166720458-ebe54efe-afee-44d3-be8c-f4053b6bc8dc.gif" alt="" width="320" align="right">
+
 Automation, SecOps, or a process that's slowly killing your team: [k3llycodex@gmail.com](mailto:k3llycodex@gmail.com) or [LinkedIn](https://www.linkedin.com/in/kellyheger/)
+
+<br clear="right">
+
+<p align="center"><img src="https://user-images.githubusercontent.com/103770244/166744549-fdec55ef-f30a-44d2-86f3-38796329ad24.gif" alt="" width="600"></p>
 
 <sub>No responders were harmed in the making of these bots. Several were allowed to sleep.</sub>
