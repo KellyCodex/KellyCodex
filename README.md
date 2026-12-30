@@ -1,84 +1,51 @@
-# ✨Oh Hey ✨
+<img src="banner.svg" alt="Security bots on a short leash. One large robot holds the strings of four smaller ones." width="100%">
 
-<div align="center">
-<img hight="300" width="800" alt="GIF" align="center" src="https://user-images.githubusercontent.com/103770244/166743555-ea946023-f0a8-47de-8999-a62f5004c18f.gif">
-</div>
+I'm an incident responder by trade. I used to lie on the floor between incident calls, so now I build security bots for people who could use some floor time.
 
-</br>
+Security teams are getting hit hard, and nobody in the middle of it has a free afternoon to automate the boring parts. I do. So I'm building them out here, where anyone can use them.
 
-# About Me :
+## The bots
 
-💻 I build automation, alerting, DFIR workflows, and dashboards in health tech environments.  
-⚡ Currently learning: Python automation, incident response, and SIEM workflows.
+| | What it does | Known for |
+|---|---|---|
+| **[Threat Bot](https://github.com/KellyCodex/threat-intel-bot)** | Matches your tech stack to new vulnerabilities and posts what to fix first in Slack | Bad news, every weekday, 7:30 AM |
+| **[Evidence Bot](https://github.com/KellyCodex/evidence-bot)** | Turns Okta and AWS logs into one timeline and a one-page finding | Knowing exactly where you were at 2:13 AM |
+| **[IR Paperwork Bot](https://github.com/KellyCodex/ir-paperwork-bot)** | Runs the incident channel, updates Jira and drafts the post-mortem | Suffering so you don't have to |
+| **[Mom Ops Bot](https://github.com/KellyCodex/mom-ops-bot)** | Turns school and family email into calendar events and reminders | Never being ambushed by picture day |
+| 🎸 **[Master of Puppets](https://github.com/KellyCodex/master-of-puppets)** | Watches the other four for stolen keys, changed code and bad behavior | Trusting no one, including itself |
 
+**How they work together:** Threat Bot says what to patch. Evidence Bot checks whether anyone got in. IR Paperwork Bot writes it all down. Master of Puppets holds the strings.
 
-## Skills & Tools
-Python | Bash | C# | PHP | GitHub Actions | SIEM | DFIR
+## House rules
 
-## Projects
-- [Threat Enrichment Script](link) – parses alerts and enriches with threat intel
-- [SIEM Dashboard Automation](link) – automates report generation
-- [Incident Response Template](link) – markdown workflow for IR teams
+1. **A human makes the big calls.** Bots recommend. People decide.
+2. **"I don't know" is a complete sentence.** If a check didn't run, the report says so. Nobody gets a fake all-clear.
+3. **Everything leaves a trail.** Evidence is fingerprinted, approvals have names on them, and logs get checked for edits.
+4. **The AI stays in its cage.** It can write a draft or pull out a date. It can't click, send or spend.
+5. **Talk like a person.** If an executive needs a glossary, I'm not done writing.
 
+## What I work with
 
-</br>
-</br>
+**Know it well:** incident response, DFIR, SIEM, alerting, Slack, Jira, and explaining bad news to people in nice shoes
 
+**Getting better every week:** Python, GitHub, detection engineering
 
-</br>
+These are working prototypes. Each security bot's README says what it can't do, because that's the part you actually need to know.
 
-<p align="center">
+## Contact
 
-<!-- For more icons please follow  https://github.com/MikeCodesDotNET/ColoredBadges -->
-<img src="https://user-images.githubusercontent.com/103770244/166725930-97616517-c53c-4ef1-9f96-b38b15a05e77.png" alt="python" width="120" hight="50">
-<img src="https://user-images.githubusercontent.com/103770244/166725919-618ea0bb-e21c-4669-9a62-2e6de4c88305.png" alt="bash" width="100" hight="50">
-</br>
-<img src="https://user-images.githubusercontent.com/103770244/166725905-0549aea8-dba1-4fb3-9333-faf08f403610.png" alt="visualstudio_code" width="240" hight="50">
-</br>
-<img src="https://user-images.githubusercontent.com/103770244/166725911-7011c7b6-4d9d-42af-ba34-8e95bc0330b3.png" alt="pc" width="100" hight="50">
-</p>
-</br>
+<table>
+<tr>
+<td width="280"><img src="https://user-images.githubusercontent.com/103770244/166720458-ebe54efe-afee-44d3-be8c-f4053b6bc8dc.gif" alt="Two Dr. Stone characters whispering to each other" width="260"></td>
+<td>
+<b>Me, to the only other security person in the meeting.</b>
+<br><br>
+If your team is getting hammered, take a bot. If you want help, an extra brain, or someone who gets it, say hi.
+<br><br>
+<a href="mailto:k3llycodex@gmail.com">Email me</a><br>
+<a href="https://www.linkedin.com/in/kellyheger/">LinkedIn</a>
+</td>
+</tr>
+</table>
 
-# Contact Me :
-
-<p>
-
-<img hight="320" width="450" align="right" alt="GIF" src="https://user-images.githubusercontent.com/103770244/166720458-ebe54efe-afee-44d3-be8c-f4053b6bc8dc.gif">
-
-
-If you want to reach out to me about automation, SecOps or dashboards. You can find me here:
-
-<a href="mailto:k3llycodex@gmail.com">
- <img align="left" alt="Gmail" width="130" hight="100" src="https://user-images.githubusercontent.com/103770244/166725886-67f8724e-372f-4d88-9b1a-7601f513477c.png" />
-</a>
-<a href="https://www.linkedin.com/in/kellyheger/">
-  <img align="left" alt="Linkedin" width="150" hight="100" src="https://user-images.githubusercontent.com/103770244/166725894-df2d01c5-e819-4e24-b2cf-6a49f5c02be1.png" />
-</br>
-</br>
-</br>
-</br>
-</br>
-
-</p>
-</br>
-</br>
-</br>
-<p align="left" >  
-  <a href="https://github.com/KellyCodex/github-readme-stats"> 
-   
-</br>
-</br>
- 
-<img  src="https://github-readme-stats.vercel.app/api?username=KellyCodex&&show_icons=true&theme=radical"/>
-</br>
-  </a>
-  </p>
-  </br>
-
-  
-  # ✨Thanks for stopping by ✨
-  <div align="center">
-<img hight="200" width="800" alt="GIF" align="center" src="https://user-images.githubusercontent.com/103770244/166744549-fdec55ef-f30a-44d2-86f3-38796329ad24.gif">
-
-*************
-
+<sub>No responders were harmed in the making of these bots. Several were allowed to sleep.</sub>
