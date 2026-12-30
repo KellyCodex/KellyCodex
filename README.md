@@ -41,11 +41,11 @@ These are working prototypes, built in the open. Each security bot's README says
 
 <table>
 <tr>
-<td width="280"><img src="https://user-images.githubusercontent.com/103770244/166720458-ebe54efe-afee-44d3-be8c-f4053b6bc8dc.gif" alt="Dr. Stone GIF" width="260"></td>
+<td width="280"><img src="https://user-images.githubusercontent.com/103770244/166720458-ebe54efe-afee-44d3-be8c-f4053b6bc8dc.gif" alt="Two Dr. Stone characters whispering to each other" width="260"></td>
 <td>
-<b>Me, when the logs finally make sense.</b>
+<b>Threat Bot and Evidence Bot, discussing your MFA settings.</b>
 <br><br>
-Got a process that's slowly killing your team? Let's fix it with science.
+Got a process that's slowly killing your team? Tell me everything.
 <br><br>
 <a href="mailto:k3llycodex@gmail.com">k3llycodex@gmail.com</a><br>
 <a href="https://www.linkedin.com/in/kellyheger/">LinkedIn</a>
