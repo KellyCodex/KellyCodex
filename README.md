@@ -1,8 +1,8 @@
 <img src="banner.svg" alt="Security bots on a short leash. One large robot holds the strings of four smaller ones." width="100%">
 
-I'm a former incident responder with a background in health tech. Now I build security bots for the parts of the job that break people.
+I'm an incident responder by trade. I used to lie on the floor between incident calls, so now I build security bots for people who could use some floor time.
 
-They do the tedious work, keep the evidence, and don't make a risky move without a human pulling the string.
+Security teams are getting hit hard, and nobody in the middle of it has a free afternoon to automate the boring parts. I do. So I'm building them out here, where anyone can use them.
 
 ## The bots
 
@@ -26,14 +26,11 @@ They do the tedious work, keep the evidence, and don't make a risky move without
 
 ## What I work with
 
-| | |
-|---|---|
-| **Security** | Incident response, DFIR, SIEM, threat intel, detection and alerting |
-| **Languages** | Python, Bash, C#, PHP, Google Apps Script |
-| **Platforms** | Slack, Jira, Confluence, Datadog, Okta, AWS CloudTrail, GitHub Actions |
-| **Frameworks** | MITRE ATT&CK, CISA KEV, OWASP Top 10 for Agentic Applications |
+**Know it well:** incident response, DFIR, SIEM, alerting, Slack, Jira, and explaining bad news to people in nice shoes
 
-These are working prototypes, built in the open. Each security bot's README says what it can't do, because that's the part you actually need to know.
+**Getting better every week:** Python, GitHub, detection engineering
+
+These are working prototypes. Each security bot's README says what it can't do, because that's the part you actually need to know.
 
 ## Contact
 
@@ -41,9 +38,9 @@ These are working prototypes, built in the open. Each security bot's README says
 <tr>
 <td width="280"><img src="https://user-images.githubusercontent.com/103770244/166720458-ebe54efe-afee-44d3-be8c-f4053b6bc8dc.gif" alt="Two Dr. Stone characters whispering to each other" width="260"></td>
 <td>
-<b>Threat Bot and Evidence Bot, discussing your MFA settings.</b>
+<b>Me, to the only other security person in the meeting.</b>
 <br><br>
-Got a process that's slowly killing your team? Tell me everything.
+If your team is getting hammered, take a bot. If you want help, an extra brain, or someone who gets it, say hi.
 <br><br>
 <a href="mailto:k3llycodex@gmail.com">Email me</a><br>
 <a href="https://www.linkedin.com/in/kellyheger/">LinkedIn</a>
