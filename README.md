@@ -26,7 +26,7 @@ Security teams are getting hit hard, and nobody in the middle of it has a free a
 
 ## How I build them
 
-Claude writes most of the code. I tell it what to build, what the bot isn't allowed to touch, and when it's wrong, which is a lot. I've worked enough incidents to know what a tired person needs at 2 AM. It's never 40 more alerts.
+Claude writes most of the code. I tell it what to build, what the bot isn't allowed to touch, and when it's wrong, which is a lot. I've been the tired person on the 2 AM call, so I build bots that give you one clear recommendation instead of 40 more alerts. You still make the call.
 
 ## What I work with
 
