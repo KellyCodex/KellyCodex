@@ -26,7 +26,7 @@ Security teams are getting hit hard, and nobody in the middle of it has a free a
 
 ## How I build them
 
-I decide what each bot does, what it's never allowed to do, and what counts as a wrong answer. Then I run it, break it and send it back. Claude helps me write the code. The judgment calls come from working real incidents.
+Claude writes most of the code. I tell it what to build, what the bot isn't allowed to touch, and when it's wrong, which is a lot. I've worked enough incidents to know what a tired person needs at 2 AM. It's never 40 more alerts.
 
 ## What I work with
 
