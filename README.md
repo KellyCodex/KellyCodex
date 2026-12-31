@@ -1,8 +1,8 @@
 <img src="banner.svg" alt="Security bots on a short leash. One large robot holds the strings of four smaller ones." width="100%">
 
-I'm an incident responder by trade. I used to lie on the floor between incident calls, so now I build security bots for people who could use some floor time.
+I've led over 500 incidents. I used to lie on the floor between incident calls, so now I build security bots for people who could use some floor time.
 
-Security teams are getting hit hard, and nobody in the middle of it has a free afternoon to automate the boring parts. I do. So I'm building them out here, where anyone can use them.
+Security teams are getting hit hard, and nobody in the middle of it has a free afternoon to automate the boring parts. I do. So I'm building them out here, where anyone can use them. I had a lot of fun making these.
 
 ## The bots
 
@@ -26,7 +26,7 @@ Security teams are getting hit hard, and nobody in the middle of it has a free a
 
 ## How I build them
 
-Claude writes most of the code. I tell it what to build, what the bot isn't allowed to touch, and when it's wrong, which is a lot. I've been the tired person on the 2 AM call, so I build bots that give you one clear recommendation instead of 40 more alerts. You still make the call.
+Claude writes most of the code. I tell it what to build, what the bot isn't allowed to touch, and when it's wrong, which is a lot. I've been the tired person on the incident call, so I build bots that give you one clear recommendation instead of 40 more alerts. You still make the call.
 
 ## What I work with
 
@@ -52,4 +52,4 @@ If your team is getting hammered, take a bot. If you want help, an extra brain, 
 </tr>
 </table>
 
-<sub>No responders were harmed in the making of these bots. Several were allowed to sleep.</sub>
+<sub>No responders were harmed in the making of these bots. Several were allowed to sleep. Powered by Extra spearmint gum and Paramore.</sub>
