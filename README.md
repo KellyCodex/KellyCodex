@@ -24,6 +24,10 @@ Security teams are getting hit hard, and nobody in the middle of it has a free a
 4. **The AI stays in its cage.** It can write a draft or pull out a date. It can't click, send or spend.
 5. **Talk like a person.** If an executive needs a glossary, I'm not done writing.
 
+## How I build them
+
+Claude writes most of the code. I tell it what to build, what the bot isn't allowed to touch, and when it's wrong, which is a lot. I've been the tired person on the 2 AM call, so I build bots that give you one clear recommendation instead of 40 more alerts. You still make the call.
+
 ## What I work with
 
 **Know it well:** incident response, DFIR, SIEM, alerting, Slack, Jira, and explaining bad news to people in nice shoes
