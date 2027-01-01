@@ -14,7 +14,7 @@ Security teams are getting hit hard, and nobody in the middle of it has a free a
 | **[Mom Ops Bot](https://github.com/KellyCodex/mom-ops-bot)** | Turns school and family email into calendar events and reminders | Never being ambushed by picture day |
 | 🎸 **[Master of Puppets](https://github.com/KellyCodex/master-of-puppets)** | Watches the other four for stolen keys, changed code and bad behavior | Trusting no one, including itself |
 
-**How they work together:** Threat Bot says what to patch. Evidence Bot checks whether anyone got in. IR Paperwork Bot writes it all down. Master of Puppets holds the strings.
+**How they work together:** Threat Bot says what to patch. Evidence Bot checks whether anyone got in. IR Paperwork Bot writes it all down. Master of Puppets holds the strings. **[See the architecture, and where your data goes.](ARCHITECTURE.md)**
 
 ## House rules
 
