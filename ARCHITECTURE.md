@@ -76,6 +76,6 @@ GitHub builds and tests the three containers on every change. None of them has b
 
 ## What's next
 
-1. Teach Master of Puppets to watch containers, so nothing depends on one PC.
+1. Move Master of Puppets into a container, watching first and stopping bots later. To stop them, it would need control of Docker, and no bot gets that much power until there's a safe limit on it.
 2. Move keys out of `.env` files and into a secrets manager.
 3. Test Evidence Bot on public logs from real attacks, not only made-up ones.
